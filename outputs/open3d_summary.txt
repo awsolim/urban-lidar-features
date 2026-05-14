@@ -1,0 +1,21 @@
+Loading ROI with Open3D: data\processed\roi_road_section.ply
+
+--- Original ROI ---
+Number of points: 818,107
+Min XYZ: [6.27595021e+05 4.84221884e+06 1.33587006e+02]
+Max XYZ: [6.27648634e+05 4.84227700e+06 1.49371002e+02]
+Range XYZ: [53.613037 58.166992 15.783996]
+
+--- Downsampling ---
+Voxel size: 0.1
+Downsampled points: 199,262
+
+--- Normal Estimation ---
+Estimated normals for downsampled point cloud.
+
+--- Plane Fit ---
+Plane equation: -0.00211x + 0.00302y + 0.99999z + -13457.37500 = 0
+Plane inliers: 103,402 / 199,262
+Approximate plane angle from horizontal: 0.211 degrees
+
+Saved downsampled point cloud to: data\processed\roi_downsampled_open3d.ply

@@ -1,0 +1,78 @@
+Analyzing ROI file: data\processed\roi_road_section.ply
+
+--- PLY Columns Found ---
+('x', 'y', 'z', 'red', 'green', 'blue', 'scalar_Intensity', 'scalar_GPSTime', 'scalar_ScanAngleRank', 'scalar_Label')
+
+Using label column: scalar_Label
+
+--- ROI Geometry Stats ---
+Number of points: 818,107
+
+Min XYZ:
+x    6.275950e+05
+y    4.842219e+06
+z    1.335870e+02
+dtype: float64
+
+Max XYZ:
+x    6.276486e+05
+y    4.842277e+06
+z    1.493710e+02
+dtype: float64
+
+Range XYZ:
+x    53.613037
+y    58.166992
+z    15.783996
+dtype: float64
+
+Approx. X range: 53.613
+Approx. Y range: 58.167
+Elevation/Z range: 15.784
+
+--- Label Counts ---
+ label_id    class_name  points  percent
+        0  Unclassified   17213     2.10
+        1        Ground  589852    72.10
+        2 Road_markings   63741     7.79
+        3       Natural   25602     3.13
+        4      Building   13718     1.68
+        5  Utility_line    5906     0.72
+        6          Pole   13633     1.67
+        7           Car   88442    10.81
+
+--- Elevation Stats: Ground (1) ---
+Point count: 589,852
+Z min: 133.587
+Z max: 141.119
+Z mean: 134.901
+Z range: 7.532
+
+--- Elevation Stats: Road_markings (2) ---
+Point count: 63,741
+Z min: 134.668
+Z max: 135.126
+Z mean: 134.874
+Z range: 0.458
+
+--- Elevation Stats: Pole (6) ---
+Point count: 13,633
+Z min: 134.798
+Z max: 149.371
+Z mean: 139.687
+Z range: 14.573
+
+--- Elevation Stats: Car (7) ---
+Point count: 88,442
+Z min: 134.637
+Z max: 137.064
+Z mean: 135.649
+Z range: 2.427
+
+--- Rough Ground Slope Estimate ---
+Start average Z: 134.803
+End average Z: 134.928
+Elevation change: 0.125
+Horizontal distance: 27.349
+Slope ratio: 0.00456
+Slope percent: 0.46%

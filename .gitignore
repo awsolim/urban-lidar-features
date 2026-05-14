@@ -1,0 +1,14 @@
+.venv/
+.venv312/
+__pycache__/
+*.pyc
+
+data/raw/
+*.las
+*.laz
+
+# Optional: ignore large point cloud files
+# Keep this if your processed PLY files are large
+data/processed/*.ply
+
+.DS_Store
